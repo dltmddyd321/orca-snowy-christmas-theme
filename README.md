@@ -1,0 +1,39 @@
+# Snowy Christmas
+
+A pixel-art Christmas night theme for [Orca](https://github.com/stablyai/orca).
+A cute Rudolph and Santa stand on a snowy hill while snow slowly falls behind your chats and terminals.
+
+![Snowy Christmas](images/cover.png)
+
+## Install
+
+In Orca, open Settings → Plugins and install from this repository's URL, or run:
+
+```sh
+orca plugin install dltmddyd321/orca-snowy-christmas-theme
+```
+
+Then choose **Snowy Christmas Night** under Settings → Appearance (and as the terminal theme if you like).
+
+## See the picture clearly
+
+The background only shows through translucent terminals and chats.
+Set **Background Opacity** to about **0.2** in Settings. With the default value (opaque) you only see the dark blue theme color.
+
+- The falling snow is a 24-second looping video. It plays while the Orca window is focused and macOS "Reduce motion" is off; otherwise the still image shows.
+
+---
+
+## 한국어 안내
+
+Orca용 도트 그림 크리스마스 테마입니다. 눈 덮인 언덕 위의 루돌프와 산타 뒤로 눈이 천천히 내립니다.
+
+1. 위 명령어로 설치하거나, Orca 설정 → 플러그인에서 이 저장소 주소로 설치합니다.
+2. 설정 → 모양에서 **Snowy Christmas Night**를 고릅니다.
+3. 설정에서 **배경 불투명도**를 **0.2** 정도로 낮춥니다. 기본값(불투명)이면 그림이 가려져 파란 배경만 보입니다.
+
+눈 내리는 영상은 Orca 창이 활성 상태이고 macOS "동작 줄이기"가 꺼져 있을 때 재생됩니다.
+
+## License
+
+MIT
