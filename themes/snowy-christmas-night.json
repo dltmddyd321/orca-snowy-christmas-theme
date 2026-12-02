@@ -3,7 +3,7 @@
   "base": "dark",
   "background": {
     "path": "images/snowy-christmas.webp",
-    "videoPath": "images/snowy-christmas.mp4",
+    "videoPath": "images/snowy-christmas.webm",
     "opacity": 0.5,
     "size": "cover",
     "position": "bottom"

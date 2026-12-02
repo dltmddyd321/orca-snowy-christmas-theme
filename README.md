@@ -26,7 +26,7 @@ Then choose **Snowy Christmas Night** under Settings → Appearance (and as the 
 The background only shows through translucent terminals and chats.
 Set **Background Opacity** to about **0.2** in Settings. With the default value (opaque) you only see the dark blue theme color.
 
-- The falling snow is a 24-second looping video. It plays while the Orca window is focused and macOS "Reduce motion" is off; otherwise the still image shows.
+- The falling snow is a 24-second looping AV1 video. It plays while the Orca window is focused and macOS "Reduce motion" is off; otherwise the still image shows.
 
 ---
 
